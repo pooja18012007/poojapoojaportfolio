@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>N. Pooja Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>N. Pooja</h1>
+            <nav>
+                <ul id="nav-tabs">
+                    <li class="tab active" data-tab="home">Home</li>
+                    <li class="tab" data-tab="about">About Me</li>
+                    <li class="tab" data-tab="certificates">Certificates</li>
+                    <li class="tab" data-tab="skills">Skills</li>
+                    <li class="tab" data-tab="contact">Contact</li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="home" class="tab-content active">
+                <h2>Welcome to my Portfolio</h2>
+                <p>Hello! I’m N. Pooja. Explore my portfolio to know more about me.</p>
+            </section>
+
+            <section id="about" class="tab-content">
+                <h2>About Me</h2>
+                <p>Hi, I am N. Pooja studying in Sree Abiraami Arts and Science College for Women, Keelalathur.</p>
+            </section>
+
+            <section id="certificates" class="tab-content">
+                <h2>Certificates</h2>
+                <ul>
+                    <li>Web Development</li>
+                    <li>Cloud Computing</li>
+                    <li>Overview of English Communication</li>
+                    <li>One Day National Conference about AI</li>
+                    <li>English Typewriting (Senior)</li>
+                    <li>Add-on Course: Advertising Strategy</li>
+                </ul>
+            </section>
+
+            <section id="skills" class="tab-content">
+                <h2>Skills</h2>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>C++</li>
+                </ul>
+            </section>
+
+            <section id="contact" class="tab-content">
+                <h2>Contact Me</h2>
+                <form id="contact-form">
+                    <label for="name">Name:</label><br/>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required /><br/>
+
+                    <label for="phone">Phone:</label><br/>
+                    <input type="tel" id="phone" name="phone" placeholder="Your phone number" required /><br/>
+
+                    <label for="email">Email:</label><br/>
+                    <input type="email" id="email" name="email" placeholder="Your email address" required /><br/>
+
+                    <button type="submit">Send</button>
+                </form>
+                <div id="form-message"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2025 N. Pooja Portfolio</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
